@@ -33,3 +33,17 @@ To pursue that kind of a setup for this repository would involve ongoing overhea
 Given the experimental nature of this repository, GitHub Pages is a viable hosting platform that is free and relatively easy to deploy, as long as everything can run as a static web page. So as long as all the Steam API data can be comfortably loaded into memory (_i.e. don't use Internet Explorer_), the core searching functionality can be provided with impeccable speed.
 
 Note that since all the logic is on the client-side, a user could technically crash their own web browser by manually editing the web page to remove the relevant validation checks and then search for a short, generic word like "a".
+
+## 4. Image Previews
+
+Given that the search results provide a link to the item's unanimated image, the next logical progression would be to show the actual image. However, this has a number of implications on both the complexity of this repository and on the Steam image hosting servers as well, partly dependent on the specific method in which this feature is implemented:
+
+**Hotlink image files** - While an image can be directly loaded from the source into the search results page, it's [generally understood as a bad practice](https://developer.mozilla.org/en-US/docs/Glossary/Hotlink) in a variety of ways, so it makes sense that it should be avoided, even for a simple application such as this one.
+
+**Download all images and load them from local storage** - Another idea is to download every single item image from Steam and show those instead of using Steam's network resources directly. This brings about major scalability and maintainability concerns, particularly around the [recommended repository size limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github#repository-size-limits) for a GitHub repository.
+
+**Upload all images to a third party image hosting service and hotlink to them** - While this does work around the repository limitations imposed by GitHub, some of these services have their own terms and conditions around how long images will be hosted for, and especially around how that service is intended to be used. For example, [Imgur's FAQ explicitly states that it is not to be used as a content delivery network](https://help.imgur.com/hc/en-us/articles/115003264766-FAQ-for-Forum-Users-), which is more or less what's being done in this case.
+
+### Resolution
+
+While not entirely ideal, simply showing a link to the item image should be sufficient enough to still be considered useful to an end user. As a beneficial side effect, this also means users won't have to see (potentially NSFW) images they'd rather not look at unless they deliberately click on the link provided.
