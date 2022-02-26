@@ -6,9 +6,9 @@ Steam has thousands of apps, which can include both games and other virtual good
 
 ### Resolution
 
-The [Background Viewer provided by the Steam Card Exchange](https://www.steamcardexchange.net/index.php?backgroundviewer) lists all apps that have an obtainable background. In early 2022, this list contains about 11000 items, which is a considerably smaller data set with the guarantee that the Steam API will have Points Shop information about these apps.
+The [Game Showcase provided by the Steam Card Exchange](https://www.steamcardexchange.net/index.php?showcase) lists all apps that have obtainable cards or badges, which by extension indicates which apps have potential Points Shop items associated with them. In early 2022, this list contains about 11000 items, which is a considerably smaller data set with the guarantee that the Steam API will have Points Shop information about these apps.
 
-Of course, the caveat is that an app which provides other items on the Points Shop _except_ backgrounds won't be considered. Also, this heavily relies on the Steam Card Exchange correctly and consistently updating their Background Viewer with current app information.
+Of course, this heavily relies on the Steam Card Exchange correctly and consistently updating their Showcase page with current app information, and could potentially be omitting apps exclusively listed on the [Background Viewer](https://www.steamcardexchange.net/index.php?backgroundviewer), although this has yet to be confirmed.
 Thus, it is entirely plausible that the data set in this repository is only a partial percentage of the total Points Shop items provided by the Steam API.
 
 ## 2. Data pagination
