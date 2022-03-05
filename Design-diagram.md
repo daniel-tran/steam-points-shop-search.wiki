@@ -2,7 +2,7 @@ This is a summary of how this repository obtains the Points Shop information fro
 
 ```
  -----------------------                                                                             -------------------
-|   Background Viewer   |               -----------                                                 | Steam Points Shop |
+|    Showcase page      |               -----------                                                 | Steam Points Shop |
 | (Steam Card Exchange) |              | Steam API |----------------------                          |    Search page    |
  -----------------------                -----------                       |                          -------------------
            |                                  ^                           |                                  ^
