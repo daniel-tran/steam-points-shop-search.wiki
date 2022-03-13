@@ -21,7 +21,7 @@ The problem with the QueryRewardItems endpoint provided by the Steam API is that
 
 Nonetheless, this repository still includes a mechanism for obtaining Points Shop information from these endpoints in this cursor-based way, and can be run using `npm run start-recursive`.
 
-With the current approach using the [Background Viewer provided by the Steam Card Exchange](https://www.steamcardexchange.net/index.php?backgroundviewer), apps exclusive to the Points Shop are accounted for and the resulting data is such that users are less likely to stumble across items from the Points Shop which are no longer purchasable.
+With the current approach using the [Game Showcase provided by the Steam Card Exchange](https://www.steamcardexchange.net/index.php?showcase), apps exclusive to the Points Shop are accounted for and the resulting data is such that users are less likely to stumble across items from the Points Shop which are no longer purchasable.
 
 ## 3. The complexity of a proper client/server application
 
